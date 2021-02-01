@@ -8,7 +8,6 @@ import mmdet2trt.ops.util_ops as mm2trt_util
 from mmdet2trt.core.post_processing import merge_aug_masks
 
 
-@register_wraper("mmdet.models.roi_heads.HybridTaskCascadeRoIHead")
 @register_wraper("mmdet.models.roi_heads.CascadeRoIHead")
 class CascadeRoIHeadWraper(nn.Module):
     def __init__(self, module, wrap_config):
